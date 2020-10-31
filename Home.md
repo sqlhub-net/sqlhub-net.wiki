@@ -1,4 +1,4 @@
-## Mission: Improve data accessibility
+## Mission: Make data accessible. Make analysis easy.
 
 Q: What do we do?  
 A: Provide instant and convenient access to valuable datasets.
